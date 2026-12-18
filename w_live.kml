@@ -185,55 +185,55 @@
         </Style>
         <Placemark id="3">
             <name>CA091 (previously Yowlumni Disperser)</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#6</styleUrl>
             <Polygon id="2">
                 <outerBoundaryIs>
                     <LinearRing id="4">
-                        <coordinates>-118.61602543505325,35.886809630975854,0.0 -118.58370717327713,35.911028646716424,0.0 -118.59267635419496,35.94504060824659,0.0 -118.63398254445408,35.9548257386222,0.0 -118.66629483478724,35.93060002563914,0.0 -118.65730692098809,35.89659588385719,0.0 -118.61602543505325,35.886809630975854,0.0</coordinates>
+                        <coordinates>-118.59267635419496,35.94504060824659,0.0 -118.56033189002511,35.9692495701328,0.0 -118.56929955281906,36.003250346631155,0.0 -118.61063046324843,36.01303436831596,0.0 -118.64296897601527,35.98881871784515,0.0 -118.63398254445408,35.9548257386222,0.0 -118.59267635419496,35.94504060824659,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="10">
-            <name>CA131</name>
+            <name>CA195</name>
             <description>Last Adjusted: 12/17/2026</description>
             <styleUrl>#13</styleUrl>
             <Polygon id="9">
                 <outerBoundaryIs>
                     <LinearRing id="11">
-                        <coordinates>-120.33082987426111,39.61190127027127,0.0 -120.29803486434173,39.63607634852333,0.0 -120.30780135167763,39.668727181994,0.0 -120.35038170286225,39.677195074764825,0.0 -120.38316825095414,39.65301413847316,0.0 -120.37338292668703,39.62037117171774,0.0 -120.33082987426111,39.61190127027127,0.0</coordinates>
+                        <coordinates>-120.1337375777254,39.75679675259486,0.0 -120.10081367684772,39.780909618636166,0.0 -120.11054063816785,39.81354689290275,0.0 -120.15321055893384,39.82206354965354,0.0 -120.18612620626243,39.79794480942455,0.0 -120.1763802033784,39.76531529097423,0.0 -120.1337375777254,39.75679675259486,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="17">
-            <name>CA195</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <name>CA196</name>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#20</styleUrl>
             <Polygon id="16">
                 <outerBoundaryIs>
                     <LinearRing id="18">
-                        <coordinates>-120.1337375777254,39.75679675259486,0.0 -120.10081367684772,39.780909618636166,0.0 -120.11054063816785,39.81354689290275,0.0 -120.15321055893384,39.82206354965354,0.0 -120.18612620626243,39.79794480942455,0.0 -120.1763802033784,39.76531529097423,0.0 -120.1337375777254,39.75679675259486,0.0</coordinates>
+                        <coordinates>-120.2092677390832,39.74118383032516,0.0 -120.1763802033784,39.76531529097423,0.0 -120.18612620626243,39.79794480942455,0.0 -120.22877873999778,39.8064350813815,0.0 -120.26165793547048,39.78229775744982,0.0 -120.25189295446238,39.749676029161606,0.0 -120.2092677390832,39.74118383032516,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="24">
             <name>CA208</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#27</styleUrl>
             <Polygon id="23">
                 <outerBoundaryIs>
                     <LinearRing id="25">
-                        <coordinates>-120.28474405424218,39.72552605118053,0.0 -120.25189295446238,39.749676029161606,0.0 -120.26165793547048,39.78229775744982,0.0 -120.30429294790633,39.79076168764183,0.0 -120.33713562104963,39.7666058573941,0.0 -120.32735172543369,39.73399195351484,0.0 -120.28474405424218,39.72552605118053,0.0</coordinates>
+                        <coordinates>-120.2092677390832,39.74118383032516,0.0 -120.1763802033784,39.76531529097423,0.0 -120.18612620626243,39.79794480942455,0.0 -120.22877873999778,39.8064350813815,0.0 -120.26165793547048,39.78229775744982,0.0 -120.25189295446238,39.749676029161606,0.0 -120.2092677390832,39.74118383032516,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="31">
-            <name>CA196</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <name>CA131</name>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#34</styleUrl>
             <Polygon id="30">
                 <outerBoundaryIs>
@@ -244,8 +244,8 @@
             </Polygon>
         </Placemark>
         <Placemark id="38">
-            <name>CA187</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <name>CA124 (previously Whaleback Disperser 2)</name>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#41</styleUrl>
             <Polygon id="37">
                 <outerBoundaryIs>
@@ -257,19 +257,19 @@
         </Placemark>
         <Placemark id="45">
             <name>CA077; pack origin: Whaleback</name>
-            <description>Last Adjusted: 12/16/2026</description>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#48</styleUrl>
             <Polygon id="44">
                 <outerBoundaryIs>
                     <LinearRing id="46">
-                        <coordinates>-121.4000986893688,41.24319549899925,0.0 -121.36722116279581,41.26737080255233,0.0 -121.37743959155782,41.299279749781135,0.0 -121.42055417382218,41.30700546025817,0.0 -121.453421674673,41.282824670342876,0.0 -121.44318463717396,41.25092366044158,0.0 -121.4000986893688,41.24319549899925,0.0</coordinates>
+                        <coordinates>-121.16430348034392,41.14030827186812,0.0 -121.13135779677594,41.16444818905086,0.0 -121.14150214386214,41.196435792717025,0.0 -121.184610952829,41.2042756108931,0.0 -121.21754691090385,41.18013015083123,0.0 -121.20738380357254,41.148150419660276,0.0 -121.16430348034392,41.14030827186812,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="52">
-            <name>CA124 (previously Whaleback Disperser 2)</name>
-            <description>Last Adjusted: 12/17/2026</description>
+            <name>CA187</name>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#55</styleUrl>
             <Polygon id="51">
                 <outerBoundaryIs>
@@ -280,7 +280,7 @@
             </Polygon>
         </Placemark>
         <Placemark id="59">
-            <name>CA147 (previously Whaleback 4)</name>
+            <name>CA179</name>
             <description>Last Adjusted: 12/17/2026</description>
             <styleUrl>#62</styleUrl>
             <Polygon id="58">
@@ -292,61 +292,61 @@
             </Polygon>
         </Placemark>
         <Placemark id="66">
-            <name>CA175</name>
+            <name>CA127 (previously Whaleback 2)</name>
             <description>Last Adjusted: 12/17/2026</description>
             <styleUrl>#69</styleUrl>
             <Polygon id="65">
                 <outerBoundaryIs>
                     <LinearRing id="67">
-                        <coordinates>-121.75146052911352,41.57544443295455,0.0 -121.71862574802223,41.599644539017895,0.0 -121.72897322774627,41.631371135165644,0.0 -121.77217395451807,41.63888963811582,0.0 -121.80499822458525,41.61468414672819,0.0 -121.79463229737942,41.582965541773746,0.0 -121.75146052911352,41.57544443295455,0.0</coordinates>
+                        <coordinates>-121.80499822458525,41.61468414672819,0.0 -121.77217395451807,41.63888963811582,0.0 -121.78253989639047,41.67059229345022,0.0 -121.8257485450095,41.67808146001963,0.0 -121.85856223234421,41.65387059790252,0.0 -121.8481778723033,41.62217594399269,0.0 -121.80499822458525,41.61468414672819,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
         <Placemark id="73">
-            <name>CA179</name>
+            <name>CA207</name>
             <description>Last Adjusted: 12/17/2026</description>
             <styleUrl>#76</styleUrl>
             <Polygon id="72">
                 <outerBoundaryIs>
                     <LinearRing id="74">
-                        <coordinates>-121.75146052911352,41.57544443295455,0.0 -121.71862574802223,41.599644539017895,0.0 -121.72897322774627,41.631371135165644,0.0 -121.77217395451807,41.63888963811582,0.0 -121.80499822458525,41.61468414672819,0.0 -121.79463229737942,41.582965541773746,0.0 -121.75146052911352,41.57544443295455,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="80">
-            <name>CA146</name>
-            <description>Last Adjusted: 12/17/2026</description>
-            <styleUrl>#83</styleUrl>
-            <Polygon id="79">
-                <outerBoundaryIs>
-                    <LinearRing id="81">
-                        <coordinates>-121.75146052911352,41.57544443295455,0.0 -121.71862574802223,41.599644539017895,0.0 -121.72897322774627,41.631371135165644,0.0 -121.77217395451807,41.63888963811582,0.0 -121.80499822458525,41.61468414672819,0.0 -121.79463229737942,41.582965541773746,0.0 -121.75146052911352,41.57544443295455,0.0</coordinates>
-                    </LinearRing>
-                </outerBoundaryIs>
-            </Polygon>
-        </Placemark>
-        <Placemark id="87">
-            <name>CA207</name>
-            <description>Last Adjusted: 12/17/2026</description>
-            <styleUrl>#90</styleUrl>
-            <Polygon id="86">
-                <outerBoundaryIs>
-                    <LinearRing id="88">
                         <coordinates>-121.5231975111157,41.62526458831553,0.0 -121.49024474006399,41.64940815910716,0.0 -121.50053646309465,41.681158545229344,0.0 -121.54379963017516,41.68875746540012,0.0 -121.57674214983055,41.66460846479321,0.0 -121.56643177224413,41.63286597796261,0.0 -121.5231975111157,41.62526458831553,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
         </Placemark>
+        <Placemark id="80">
+            <name>CA147 (previously Whaleback 4)</name>
+            <description>Last Adjusted: 12/18/2026</description>
+            <styleUrl>#83</styleUrl>
+            <Polygon id="79">
+                <outerBoundaryIs>
+                    <LinearRing id="81">
+                        <coordinates>-121.836132947834,41.709760139990465,0.0 -121.8032902625085,41.733957638706066,0.0 -121.81367469637955,41.76562030038929,0.0 -121.85692026275345,41.77307747599169,0.0 -121.8897523077237,41.7488746205873,0.0 -121.87934944524885,41.71721995031696,0.0 -121.836132947834,41.709760139990465,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="87">
+            <name>CA175</name>
+            <description>Last Adjusted: 12/18/2026</description>
+            <styleUrl>#90</styleUrl>
+            <Polygon id="86">
+                <outerBoundaryIs>
+                    <LinearRing id="88">
+                        <coordinates>-121.836132947834,41.709760139990465,0.0 -121.8032902625085,41.733957638706066,0.0 -121.81367469637955,41.76562030038929,0.0 -121.85692026275345,41.77307747599169,0.0 -121.8897523077237,41.7488746205873,0.0 -121.87934944524885,41.71721995031696,0.0 -121.836132947834,41.709760139990465,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
         <Placemark id="94">
-            <name>CA127 (previously Whaleback 2)</name>
-            <description>Last Adjusted: 12/16/2026</description>
+            <name>CA146</name>
+            <description>Last Adjusted: 12/18/2026</description>
             <styleUrl>#97</styleUrl>
             <Polygon id="93">
                 <outerBoundaryIs>
                     <LinearRing id="95">
-                        <coordinates>-121.65288780396497,41.64801261803621,0.0 -121.61998463684036,41.6721805294153,0.0 -121.63031353477201,41.70389909623542,0.0 -121.67356417487375,41.71144181528955,0.0 -121.70645693183982,41.6872685031824,0.0 -121.69610947735313,41.65555787684491,0.0 -121.65288780396497,41.64801261803621,0.0</coordinates>
+                        <coordinates>-121.836132947834,41.709760139990465,0.0 -121.8032902625085,41.733957638706066,0.0 -121.81367469637955,41.76562030038929,0.0 -121.85692026275345,41.77307747599169,0.0 -121.8897523077237,41.7488746205873,0.0 -121.87934944524885,41.71721995031696,0.0 -121.836132947834,41.709760139990465,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
