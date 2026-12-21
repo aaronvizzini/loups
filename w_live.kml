@@ -198,7 +198,7 @@
         </Style>
         <Placemark id="3">
             <name>CA091 (previously Yowlumni Disperser)</name>
-            <description>Last Adjusted: 12/18/2026</description>
+            <description>Last Adjusted: 12/19/2026</description>
             <styleUrl>#6</styleUrl>
             <Polygon id="2">
                 <outerBoundaryIs>
@@ -317,7 +317,7 @@
             </Polygon>
         </Placemark>
         <Placemark id="73">
-            <name>CA146</name>
+            <name>CA175</name>
             <description>Last Adjusted: 12/20/2026</description>
             <styleUrl>#76</styleUrl>
             <Polygon id="72">
@@ -329,7 +329,7 @@
             </Polygon>
         </Placemark>
         <Placemark id="80">
-            <name>CA147 (previously Whaleback 4)</name>
+            <name>CA146</name>
             <description>Last Adjusted: 12/20/2026</description>
             <styleUrl>#83</styleUrl>
             <Polygon id="79">
@@ -341,8 +341,8 @@
             </Polygon>
         </Placemark>
         <Placemark id="87">
-            <name>CA175</name>
-            <description>Last Adjusted: 12/19/2026</description>
+            <name>CA147 (previously Whaleback 4)</name>
+            <description>Last Adjusted: 12/20/2026</description>
             <styleUrl>#90</styleUrl>
             <Polygon id="86">
                 <outerBoundaryIs>
