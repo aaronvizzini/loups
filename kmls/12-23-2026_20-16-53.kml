@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Style id="6">
+            <LineStyle id="8">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="7">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="13">
+            <LineStyle id="15">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="14">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="20">
+            <LineStyle id="22">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="21">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="27">
+            <LineStyle id="29">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="28">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="34">
+            <LineStyle id="36">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="35">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="41">
+            <LineStyle id="43">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="42">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="48">
+            <LineStyle id="50">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="49">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="55">
+            <LineStyle id="57">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="56">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="62">
+            <LineStyle id="64">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="63">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="69">
+            <LineStyle id="71">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="70">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="76">
+            <LineStyle id="78">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="77">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="83">
+            <LineStyle id="85">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="84">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="90">
+            <LineStyle id="92">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="91">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="97">
+            <LineStyle id="99">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="98">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="104">
+            <LineStyle id="106">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="105">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Style id="111">
+            <LineStyle id="113">
+                <color>ffa000a0</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="112">
+                <color>33a000a0</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="3">
+            <name>CA091 (previously Yowlumni Disperser)</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#6</styleUrl>
+            <Polygon id="2">
+                <outerBoundaryIs>
+                    <LinearRing id="4">
+                        <coordinates>-118.71659268385409,35.97434575576055,0.0 -118.68428642672541,35.99857815180284,0.0 -118.69329011319566,36.03255209221837,0.0 -118.7346187667336,36.04228578753046,0.0 -118.7669189288223,36.01804672265552,0.0 -118.75789654717204,35.98408063561621,0.0 -118.71659268385409,35.97434575576055,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="10">
+            <name>CA208</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#13</styleUrl>
+            <Polygon id="9">
+                <outerBoundaryIs>
+                    <LinearRing id="11">
+                        <coordinates>-120.25546422238233,39.62758024110705,0.0 -120.22263280858232,39.651736934861326,0.0 -120.232380395621,39.68439560077859,0.0 -120.27497831373769,39.69288974478644,0.0 -120.30780135167763,39.668727181994,0.0 -120.29803486434173,39.63607634852333,0.0 -120.25546422238233,39.62758024110705,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="17">
+            <name>CA196</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#20</styleUrl>
+            <Polygon id="16">
+                <outerBoundaryIs>
+                    <LinearRing id="18">
+                        <coordinates>-120.25546422238233,39.62758024110705,0.0 -120.22263280858232,39.651736934861326,0.0 -120.232380395621,39.68439560077859,0.0 -120.27497831373769,39.69288974478644,0.0 -120.30780135167763,39.668727181994,0.0 -120.29803486434173,39.63607634852333,0.0 -120.25546422238233,39.62758024110705,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="24">
+            <name>CA195</name>
+            <description>Last Adjusted: 12/22/2026</description>
+            <styleUrl>#27</styleUrl>
+            <Polygon id="23">
+                <outerBoundaryIs>
+                    <LinearRing id="25">
+                        <coordinates>-120.25546422238233,39.62758024110705,0.0 -120.22263280858232,39.651736934861326,0.0 -120.232380395621,39.68439560077859,0.0 -120.27497831373769,39.69288974478644,0.0 -120.30780135167763,39.668727181994,0.0 -120.29803486434173,39.63607634852333,0.0 -120.25546422238233,39.62758024110705,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="31">
+            <name>CA131</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#34</styleUrl>
+            <Polygon id="30">
+                <outerBoundaryIs>
+                    <LinearRing id="32">
+                        <coordinates>-120.38316825095414,39.65301413847316,0.0 -120.35038170286225,39.677195074764825,0.0 -120.36016631909472,39.709823535610916,0.0 -120.40275631266796,39.71826318471562,0.0 -120.43553433057484,39.69407640442966,0.0 -120.42573090212966,39.66145582328996,0.0 -120.38316825095414,39.65301413847316,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="38">
+            <name>CA207</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#41</styleUrl>
+            <Polygon id="37">
+                <outerBoundaryIs>
+                    <LinearRing id="39">
+                        <coordinates>-120.16902431457613,40.00911055564971,0.0 -120.13603239712641,40.03319657330124,0.0 -120.14579338909765,40.06574465154795,0.0 -120.1885654259219,40.074198997355914,0.0 -120.22154900636848,40.050107140409786,0.0 -120.21176890413892,40.01756678130966,0.0 -120.16902431457613,40.00911055564971,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="45">
+            <name>CA107 (previously Harvey 1)</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#48</styleUrl>
+            <Polygon id="44">
+                <outerBoundaryIs>
+                    <LinearRing id="46">
+                        <coordinates>-120.5573285809302,40.75513346288778,0.0 -120.52425197953075,40.77919813515435,0.0 -120.53419256723106,40.811426850290395,0.0 -120.57722886912286,40.81958317558039,0.0 -120.61029654135288,40.79551280953719,0.0 -120.60033685852838,40.76329181630671,0.0 -120.5573285809302,40.75513346288778,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="52">
+            <name>CA121 (previously Whaleback Disperser 1)</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#55</styleUrl>
+            <Polygon id="51">
+                <outerBoundaryIs>
+                    <LinearRing id="53">
+                        <coordinates>-121.13391056758371,41.556009277089636,0.0 -121.10081085914395,41.580079087439444,0.0 -121.11099029944377,41.61192440439525,0.0 -121.15428841205102,41.61969214203389,0.0 -121.18737834806007,41.59561681693732,0.0 -121.1771799621837,41.56377927318858,0.0 -121.13391056758371,41.556009277089636,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="59">
+            <name>CA187</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#62</styleUrl>
+            <Polygon id="58">
+                <outerBoundaryIs>
+                    <LinearRing id="60">
+                        <coordinates>-121.52726252047606,40.753663134990056,0.0 -121.49460423056438,40.77793694229943,0.0 -121.50480567789815,40.80999365542342,0.0 -121.54768375452767,40.817768474654414,0.0 -121.58033196970896,40.79348916181908,0.0 -121.57011220094752,40.761440539317555,0.0 -121.52726252047606,40.753663134990056,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="66">
+            <name>CA124 (previously Whaleback Disperser 2)</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#69</styleUrl>
+            <Polygon id="65">
+                <outerBoundaryIs>
+                    <LinearRing id="67">
+                        <coordinates>-121.63342768582693,40.83326284116961,0.0 -121.60078961545771,40.85754764464479,0.0 -121.6110275018378,40.8895574743927,0.0 -121.65392174164776,40.897274392545604,0.0 -121.6865495970751,40.87298411336086,0.0 -121.67629344566224,40.84098239574861,0.0 -121.63342768582693,40.83326284116961,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="73">
+            <name>CA077; pack origin: Whaleback</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#76</styleUrl>
+            <Polygon id="72">
+                <outerBoundaryIs>
+                    <LinearRing id="74">
+                        <coordinates>-121.20249544344246,41.38808633892295,0.0 -121.16948267283774,41.41219703432213,0.0 -121.17966309056582,41.44409013369654,0.0 -121.22287512184887,41.45186470796704,0.0 -121.25587807188687,41.42774849826679,0.0 -121.24567882942549,41.395863232799435,0.0 -121.20249544344246,41.38808633892295,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="80">
+            <name>CA179</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#83</styleUrl>
+            <Polygon id="79">
+                <outerBoundaryIs>
+                    <LinearRing id="81">
+                        <coordinates>-121.44698991470142,41.64177990985345,0.0 -121.4139979431173,41.665904474898255,0.0 -121.42427094267038,41.69766272948026,0.0 -121.46755465571587,41.70528855471363,0.0 -121.50053646309465,41.681158545229344,0.0 -121.49024474006399,41.64940815910716,0.0 -121.44698991470142,41.64177990985345,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="87">
+            <name>CA147 (previously Whaleback 4)</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#90</styleUrl>
+            <Polygon id="86">
+                <outerBoundaryIs>
+                    <LinearRing id="88">
+                        <coordinates>-121.44698991470142,41.64177990985345,0.0 -121.4139979431173,41.665904474898255,0.0 -121.42427094267038,41.69766272948026,0.0 -121.46755465571587,41.70528855471363,0.0 -121.50053646309465,41.681158545229344,0.0 -121.49024474006399,41.64940815910716,0.0 -121.44698991470142,41.64177990985345,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="94">
+            <name>CA146</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#97</styleUrl>
+            <Polygon id="93">
+                <outerBoundaryIs>
+                    <LinearRing id="95">
+                        <coordinates>-121.44698991470142,41.64177990985345,0.0 -121.4139979431173,41.665904474898255,0.0 -121.42427094267038,41.69766272948026,0.0 -121.46755465571587,41.70528855471363,0.0 -121.50053646309465,41.681158545229344,0.0 -121.49024474006399,41.64940815910716,0.0 -121.44698991470142,41.64177990985345,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="101">
+            <name>CA175</name>
+            <description>Last Adjusted: 12/23/2026</description>
+            <styleUrl>#104</styleUrl>
+            <Polygon id="100">
+                <outerBoundaryIs>
+                    <LinearRing id="102">
+                        <coordinates>-121.44698991470142,41.64177990985345,0.0 -121.4139979431173,41.665904474898255,0.0 -121.42427094267038,41.69766272948026,0.0 -121.46755465571587,41.70528855471363,0.0 -121.50053646309465,41.681158545229344,0.0 -121.49024474006399,41.64940815910716,0.0 -121.44698991470142,41.64177990985345,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="108">
+            <name>CA127 (previously Whaleback 2)</name>
+            <description>Last Adjusted: 12/22/2026</description>
+            <styleUrl>#111</styleUrl>
+            <Polygon id="107">
+                <outerBoundaryIs>
+                    <LinearRing id="109">
+                        <coordinates>-121.5231975111157,41.62526458831553,0.0 -121.49024474006399,41.64940815910716,0.0 -121.50053646309465,41.681158545229344,0.0 -121.54379963017516,41.68875746540012,0.0 -121.57674214983055,41.66460846479321,0.0 -121.56643177224413,41.63286597796261,0.0 -121.5231975111157,41.62526458831553,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>
